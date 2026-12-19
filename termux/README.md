@@ -1,3 +1,5 @@
-# Termux — busq secadoras 7000
-
-Lanzador Termux/Linux: `bash termux/busq-secadoras-7000.sh --install|--list|--run 1`. Detecta programas Python/Shell/Java del repo (ver PLATAFORMAS.md).
+# Versión Termux de busq_secadoras_7000
+```bash
+chmod +x busq_secadoras_7000.sh
+./termux/busq_secadoras_7000.sh.sh <comando> [args...]
+```
